@@ -1,0 +1,10 @@
+{
+	"Type": "Live2D Expression",
+	"Parameters": [
+		{
+			"Id": "ParamMouth_Happy",
+			"Value": 0.8,
+			"Blend": "Add"
+		}
+	]
+}
