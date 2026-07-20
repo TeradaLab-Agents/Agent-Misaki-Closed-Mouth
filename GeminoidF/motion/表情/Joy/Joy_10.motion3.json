@@ -5,18 +5,97 @@
 		"Fps": 30.0,
 		"Loop": true,
 		"AreBeziersRestricted": false,
-		"CurveCount": 1,
-		"TotalSegmentCount": 1,
-		"TotalPointCount": 2,
+		"CurveCount": 5,
+		"TotalSegmentCount": 10,
+		"TotalPointCount": 25,
 		"UserDataCount": 0,
 		"TotalUserDataSize": 0
 	},
 	"Curves": [
 		{
 			"Target": "Parameter",
+			"Id": "ParamEyeLOpen_Happy",
+			"Segments": [
+				0,
+				1,
+				1,
+				0.011,
+				1,
+				0.022,
+				1,
+				0.033,
+				1,
+				0,
+				3.333,
+				1
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Id": "ParamEyeROpen_Happy",
+			"Segments": [
+				0,
+				1,
+				1,
+				0.011,
+				1,
+				0.022,
+				1,
+				0.033,
+				1,
+				0,
+				3.333,
+				1
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Id": "ParamBrowL_Happy",
+			"Segments": [
+				0,
+				1,
+				1,
+				0.011,
+				1,
+				0.022,
+				1,
+				0.033,
+				1,
+				0,
+				3.333,
+				1
+			]
+		},
+		{
+			"Target": "Parameter",
+			"Id": "ParamBrowR_Happy",
+			"Segments": [
+				0,
+				1,
+				1,
+				0.011,
+				1,
+				0.022,
+				1,
+				0.033,
+				1,
+				0,
+				3.333,
+				1
+			]
+		},
+		{
+			"Target": "Parameter",
 			"Id": "ParamMouth_Happy",
 			"Segments": [
 				0,
+				1,
+				1,
+				0.011,
+				1,
+				0.022,
+				1,
+				0.033,
 				1,
 				0,
 				3.333,
